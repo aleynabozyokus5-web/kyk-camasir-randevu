@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Çamaşır Randevu Sistemi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Çamaşır Randevu Sistemi</h1>
+
+    <form id="randevuForm">
+      <input id="adSoyad" type="text" placeholder="Ad Soyad" required>
+      <input id="odaNo" type="text" placeholder="Oda Numarası" required>
+      <input id="telefon" type="tel" placeholder="Telefon Numarası" required>
+      <input id="tarih" type="date" required>
+
+      <select id="makineTuru" required>
+        <option value="">Makine Türü Seç</option>
+        <option value="çamaşır">Çamaşır Makinesi</option>
+        <option value="kurutma">Kurutma Makinesi</option>
+      </select>
+
+      <select id="makineSec" required>
+        <option value="">Makine No Seç</option>
+      </select>
+
+      <select id="saatSec" required>
+        <option value="">Saat Seç</option>
+      </select>
+
+      <button type="submit">Randevu Al</button>
+    </form>
+
+    <div id="bildirim" role="status" aria-live="polite"></div>
+
+    <div id="randevuListesi"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+<style>
+  body {
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+</style>
+
+</html>
